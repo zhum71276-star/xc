@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020713" />
+  <title>阳新县新时代高中</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+
+  <main class="stage">
+    <header class="nav reveal">
+      <div class="mini-mark"><img src="assets/school-emblem.svg" alt="" /></div>
+      <span>NEW TIMES SENIOR SCHOOL</span>
+      <div class="nav-line"></div>
+      <span class="year">EST. 2023</span>
+    </header>
+
+    <section class="hero">
+      <div class="copy">
+        <p class="eyebrow reveal">YANGXIN · HUBEI</p>
+        <h1 class="reveal"><span>向新而行</span><br />逐光未来</h1>
+        <p class="sub reveal">阳新县新时代高中</p>
+        <p class="intro reveal">让每一次探索，都成为抵达未来的坐标。</p>
+        <div class="details reveal">
+          <span>笃学</span><i></i><span>求真</span><i></i><span>创新</span><i></i><span>致远</span>
+        </div>
+      </div>
+
+      <div class="emblem-scene" id="emblemScene" aria-label="阳新县新时代高中校徽 3D 展示">
+        <div class="orbit orbit-outer"><b></b></div>
+        <div class="orbit orbit-inner"><b></b></div>
+        <div class="emblem-wrap" id="emblemWrap">
+          <div class="emblem-depth depth-4"></div>
+          <div class="emblem-depth depth-3"></div>
+          <div class="emblem-depth depth-2"></div>
+          <div class="emblem-depth depth-1"></div>
+          <div class="emblem-face">
+            <img src="assets/school-emblem.svg" alt="阳新县新时代高中校徽" />
+            <span class="shine"></span>
+          </div>
+        </div>
+        <div class="floor-shadow"></div>
+        <span class="coordinate top">30.2159° N</span>
+        <span class="coordinate bottom">115.2152° E</span>
+      </div>
+    </section>
+
+    <footer class="footer reveal">
+      <div><span class="pulse"></span> EMBRACE THE NEW ERA</div>
+      <button id="replay" type="button"><span>重播转场</span><b>↗</b></button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

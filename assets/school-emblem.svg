@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">阳新县新时代高中校徽</title>
+  <desc id="desc">蓝色圆形校徽，中心为绿色和金色船帆及蓝色海浪</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#eef8ff"/><stop offset="1" stop-color="#dcefff"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#143fd7"/><stop offset="1" stop-color="#008cff"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#006be6" flood-opacity=".28"/>
+    </filter>
+    <path id="topArc" d="M 91 312 A 209 209 0 0 1 509 312"/>
+    <path id="bottomArc" d="M 74 341 A 229 229 0 0 0 526 341"/>
+  </defs>
+
+  <circle cx="300" cy="300" r="285" fill="url(#paper)" stroke="#1250e6" stroke-width="13" filter="url(#soft)"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#1a49c9" stroke-width="4"/>
+  <circle cx="300" cy="300" r="219" fill="#f7fbff" stroke="#2866da" stroke-width="2" opacity=".82"/>
+
+  <g fill="#1745ca" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" text-anchor="middle">
+    <text font-size="38" font-weight="700" letter-spacing="11"><textPath href="#topArc" startOffset="50%">阳新县新时代高中</textPath></text>
+    <text font-family="Arial,sans-serif" font-size="23" font-weight="500" letter-spacing="1.4"><textPath href="#bottomArc" startOffset="50%">NEW TIMES SENIOR SCHOOL OF YANGXIN</textPath></text>
+    <circle cx="62" cy="337" r="8"/><circle cx="538" cy="337" r="8"/>
+  </g>
+
+  <g transform="translate(0 10)">
+    <!-- rising blue arc behind the sails -->
+    <path d="M184 342c-21-119 34-207 132-226-78 31-116 106-98 208 2 12-11 20-34 18z" fill="url(#blue)"/>
+    <!-- green forward sail -->
+    <path d="M264 157l108-36 12 31-78 28c46 47 55 105 33 164l-48 9c29-70 13-135-27-196z" fill="#08a92d"/>
+    <!-- gold sail -->
+    <path d="M331 193l65-26-6 142c-15 17-35 30-61 39 19-58 19-105 2-155z" fill="#ffb411"/>
+    <!-- main blue hull / forward wave -->
+    <path d="M176 360c123 4 225-32 302-104-2 62-43 106-107 126-60 18-126 11-195-22z" fill="url(#blue)"/>
+    <!-- three stylised waves -->
+    <path d="M153 410c48-39 91-39 137-3 40 31 74 30 113 3 26-18 52-24 78-17-43 53-99 66-150 31-42-29-70-29-105-4-26 18-51 16-73-10z" fill="#1741ca"/>
+    <path d="M143 448c47-35 88-34 130 0 42 34 78 34 119 4 31-22 61-27 91-13-46 47-97 58-144 28-44-29-77-31-111-7-31 22-59 18-85-12z" fill="#1b50db"/>
+  </g>
+</svg>
